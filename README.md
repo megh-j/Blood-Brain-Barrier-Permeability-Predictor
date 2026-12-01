@@ -2,7 +2,7 @@
 
 # 🧠 Blood-Brain Barrier (BBB) Permeability Predictor
 
-**An AI-driven cheminformatics pipeline and interactive web app for predicting Blood-Brain Barrier permeability of drug-like molecules.**
+**An AI-driven cheminformatics pipeline and interactive web app for predicting Blood-Brain Barrier permeability in early-stage drug discovery.**
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![RDKit](https://img.shields.io/badge/Cheminformatics-RDKit-2E8B57?style=flat-square)
@@ -15,16 +15,39 @@
 
 ## 📌 Overview
 
-Predicting whether a pharmacological compound can cross the Blood-Brain Barrier (BBB) is a critical bottleneck in neuro-pharmaceutical drug discovery. This project bridges computational biology and machine learning by extracting physicochemical molecular descriptors from SMILES strings and classifying compounds as **BBB+ (Permeable)** or **BBB− (Non-Permeable)** using a trained Random Forest model—all wrapped in a clean, interactive Streamlit interface.
+Predicting whether a pharmacological compound can cross the Blood-Brain Barrier (BBB) is a critical bottleneck in neuro-pharmaceutical drug discovery, where roughly 98% of small-molecule drugs fail to reach the CNS in therapeutic concentrations. This project bridges computational biology and machine learning by extracting physicochemical molecular descriptors from SMILES strings and classifying compounds as **BBB+ (Permeable)** or **BBB− (Non-Permeable)** using a trained Random Forest model—all wrapped in an interactive Streamlit interface.
+
+---
+
+## 📄 Technical Project Report
+
+For a complete breakdown of the biological background, QSAR methodology, preprocessing pipeline, evaluation plots, and literature references, read the full 12-page report included in this repository:
+
+👉 **[Read the Full Technical Report (`AI_BBB_Report.pdf`)](./AI_BBB_Report.pdf)**
+
+*Includes: Abstract, Dataset Characteristics, Feature Normalization Rationale, Feature Importance Analysis, ROC Curve, Confusion Matrix, Streamlit Prototype Walkthroughs (Aspirin, Caffeine, Atenolol), and 10 Peer-Reviewed References.*
+
+---
+
+## 📊 Model Performance & Key Findings
+
+Trained on the **MoleculeNet BBBP dataset** (2,039 unique chemical compounds; ~76% BBB+ / 24% BBB−) with RDKit SMILES validation, salt stripping, outlier capping, and `StandardScaler` normalization:
+
+| Metric / Finding | Result |
+| :--- | :--- |
+| **ROC-AUC (AUROC)** | **0.84** |
+| **Test Accuracy** | **~83.1%** (287 TP, 52 TN, 47 FP, 22 FN) |
+| **Primary Permeability Gatekeeper** | **TPSA** (highest feature importance score, ~0.34), followed by **LogP** and **MW** |
+| **Biological Insight** | False negatives largely correspond to compounds utilizing active transport proteins rather than passive diffusion |
 
 ---
 
 ## ✨ Key Features
 
 * **SMILES Parsing & Compound Lookup:** Converts raw SMILES strings into molecular objects via RDKit and queries the PubChem API to display the compound's common name, IUPAC name, and molecular formula.
-* **Automated Descriptor Extraction:** Computes six core physicochemical properties linked to passive BBB diffusion and displays them in color-coded cards with optimal CNS reference ranges.
-* **Machine Learning Classification:** Uses a trained Random Forest classifier (trained on the MoleculeNet BBBP dataset) to output BBB+/BBB− predictions alongside model confidence scores.
-* **Interactive Workflows:** Supports instant single-molecule screening with one-click example drugs (*Aspirin, Caffeine, Dopamine, Atenolol*), with batch CSV screening and export capabilities.
+* **Automated Descriptor Extraction:** Computes core physicochemical properties linked to passive BBB diffusion and displays them in color-coded cards with optimal CNS reference ranges.
+* **Machine Learning Classification:** Uses a trained Random Forest classifier to output BBB+/BBB− predictions alongside model confidence scores.
+* **Interactive Web Interface:** Built with Streamlit and custom CSS, featuring one-click example molecules (*Aspirin, Caffeine, Dopamine, Atenolol*) for instant testing.
 
 ---
 
@@ -60,7 +83,7 @@ BBB-Permeability-Classifier/
 ├── app.py                  # Interactive Streamlit web application
 ├── model_training.py       # RDKit feature extraction & Random Forest training script
 ├── requirements.txt        # Project dependencies
-├── AI_BBB_Report.pdf       # Technical project report
+├── AI_BBB_Report.pdf       # Full 12-page technical project report
 └── README.md               # Project documentation
 ```
 
