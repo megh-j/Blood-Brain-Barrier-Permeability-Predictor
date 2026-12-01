@@ -17,7 +17,7 @@
 
 Predicting whether a pharmacological compound can cross the Blood-Brain Barrier (BBB) is a critical bottleneck in neuro-pharmaceutical drug discovery, where roughly 98% of small-molecule drugs fail to reach the CNS in therapeutic concentrations. This project bridges computational biology and machine learning by extracting physicochemical molecular descriptors from SMILES strings and classifying compounds as **BBB+ (Permeable)** or **BBB− (Non-Permeable)** using a trained Random Forest model in an interactive Streamlit interface.
 
-![BBB Permeability Predictor UI](preview1.png)(preview2.png)
+![BBB Permeability Predictor UI](preview1.png)
 ---
 
 ## 📄 Technical Project Report
