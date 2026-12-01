@@ -115,7 +115,7 @@ BBB-Permeability-Classifier/
 
 ---
 
-## 👩‍🔬 Author
+## 👩🏽‍🔬 Author
 
 **Meghna Jagadeep**  
 B.Tech Biotechnology
