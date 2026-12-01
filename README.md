@@ -45,9 +45,9 @@ Trained on the **MoleculeNet BBBP dataset** (2,039 unique chemical compounds; ~7
 ## ✨ Key Features
 
 * **SMILES Parsing & Compound Lookup:** Converts raw SMILES strings into molecular objects via RDKit and queries the PubChem API to display the compound's common name, IUPAC name, and molecular formula.
-* **Automated Descriptor Extraction:** Computes core physicochemical properties linked to passive BBB diffusion and displays them in color-coded cards with optimal CNS reference ranges.
+* **Automated Descriptor Extraction:** Computes core physicochemical properties linked to passive BBB diffusion and displays them in color coded cards with optimal CNS reference ranges.
 * **Machine Learning Classification:** Uses a trained Random Forest classifier to output BBB+/BBB− predictions alongside model confidence scores.
-* **Interactive Web Interface:** Built with Streamlit and custom CSS, featuring one-click example molecules (*Aspirin, Caffeine, Dopamine, Atenolol*) for instant testing.
+* **Interactive Web Interface:** Built with Streamlit and custom CSS, featuring example molecules (*Aspirin, Caffeine, Dopamine, Atenolol*) for instant testing.
 
 ---
 
