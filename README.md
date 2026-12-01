@@ -15,17 +15,17 @@
 
 ## 📌 Overview
 
-Predicting whether a pharmacological compound can cross the Blood-Brain Barrier (BBB) is a critical bottleneck in neuro-pharmaceutical drug discovery, where roughly 98% of small-molecule drugs fail to reach the CNS in therapeutic concentrations. This project bridges computational biology and machine learning by extracting physicochemical molecular descriptors from SMILES strings and classifying compounds as **BBB+ (Permeable)** or **BBB− (Non-Permeable)** using a trained Random Forest model—all wrapped in an interactive Streamlit interface.
+Predicting whether a pharmacological compound can cross the Blood-Brain Barrier (BBB) is a critical bottleneck in neuro-pharmaceutical drug discovery, where roughly 98% of small-molecule drugs fail to reach the CNS in therapeutic concentrations. This project bridges computational biology and machine learning by extracting physicochemical molecular descriptors from SMILES strings and classifying compounds as **BBB+ (Permeable)** or **BBB− (Non-Permeable)** using a trained Random Forest model in an interactive Streamlit interface.
 
 ---
 
 ## 📄 Technical Project Report
 
-For a complete breakdown of the biological background, QSAR methodology, preprocessing pipeline, evaluation plots, and literature references, read the full 12-page report included in this repository:
+For a complete breakdown of the biological background, QSAR methodology, preprocessing pipeline, evaluation plots, and literature references, read the report included in this repository:
 
 👉 **[Read the Full Technical Report (`AI_BBB_Report.pdf`)](./AI_BBB_Report.pdf)**
 
-*Includes: Abstract, Dataset Characteristics, Feature Normalization Rationale, Feature Importance Analysis, ROC Curve, Confusion Matrix, Streamlit Prototype Walkthroughs (Aspirin, Caffeine, Atenolol), and 10 Peer-Reviewed References.*
+*Includes: Abstract, Dataset Characteristics, Feature Normalization Rationale, Feature Importance Analysis, ROC Curve, Confusion Matrix, Streamlit Prototype Walkthroughs (Aspirin, Caffeine, Atenolol), and References.*
 
 ---
 
