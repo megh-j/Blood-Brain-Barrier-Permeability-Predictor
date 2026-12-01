@@ -65,3 +65,17 @@ BBB-Permeability-Classifier/
 ├── requirements.txt              # Project dependencies
 ├── BBB_Permeability_Report.pdf   # Technical project report
 └── README.md                     # Project documentation
+
+git clone [https://github.com/YOUR-USERNAME/BBB-Permeability-Classifier.git](https://github.com/YOUR-USERNAME/BBB-Permeability-Classifier.git)
+cd BBB-Permeability-Classifier
+
+pip install -r requirements.txt
+
+python model_training.py
+
+python model_training.py
+
+Author
+Meghna Jagadeep
+
+B.Tech Biotechnology — Vellore Institute of Technology (VIT), Vellore
