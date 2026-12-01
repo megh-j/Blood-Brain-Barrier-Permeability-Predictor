@@ -1,54 +1,67 @@
+<div align="center">
+
 # 🧠 Blood-Brain Barrier (BBB) Permeability Predictor
 
-An AI driven cheminformatics predictive pipeline and interactive web application for classifying the Blood-Brain Barrier (BBB) permeability of drug like molecules.
+**An AI-driven cheminformatics pipeline and interactive web app for predicting Blood-Brain Barrier permeability of drug-like molecules.**
 
-This project bridges computational biology and machine learning, utilizing molecular feature extraction to predict whether a compound can successfully cross the BBB, a critical bottleneck in neuro-pharmaceutical drug discovery. The results are accessible through a clean, minimalistic user interface built with Streamlit.
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
+![RDKit](https://img.shields.io/badge/Cheminformatics-RDKit-2E8B57?style=flat-square)
+![Scikit-Learn](https://img.shields.io/badge/ML-Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-# ✨ Features
+</div>
 
-SMILES Parsing: Convert raw chemical structures input as SMILES strings into manipulable molecular objects using RDKit.
+---
 
-Cheminformatics Feature Extraction: Automatically calculate core physicochemical properties:
+## 📌 Overview
 
-Molecular Weight (MolWt)
+Predicting whether a pharmacological compound can cross the Blood-Brain Barrier (BBB) is a critical bottleneck in neuro-pharmaceutical drug discovery. This project bridges computational biology and machine learning by extracting physicochemical molecular descriptors from SMILES strings and classifying compounds as **BBB+ (Permeable)** or **BBB− (Non-Permeable)** using a trained Random Forest model—all wrapped in a clean, interactive Streamlit interface.
 
-Partition Coefficient (MolLogP)
+<!-- Uncomment the line below once you upload a screenshot of your app -->
+<!-- ![BBB Permeability Predictor UI](preview.png) -->
 
-Topological Polar Surface Area (TPSA)
+---
 
-Hydrogen Bond Donors & Acceptors (NumHDonors, NumHAcceptors)
+## ✨ Key Features
 
-Machine Learning Prediction: Deploy a trained Random Forest classifier to categorize molecules into BBB+ (Permeable) or BBB- (Impermeable) with confidence probabilities.
+* **SMILES Parsing & Compound Lookup:** Converts raw SMILES strings into molecular objects via RDKit and queries the PubChem API to display the compound's common name, IUPAC name, and molecular formula.
+* **Automated Descriptor Extraction:** Computes six core physicochemical properties linked to passive BBB diffusion and displays them in color-coded cards with optimal CNS reference ranges.
+* **Machine Learning Classification:** Uses a trained Random Forest classifier (trained on the MoleculeNet BBBP dataset) to output BBB+/BBB− predictions alongside model confidence scores.
+* **Interactive Workflows:** Supports instant single-molecule screening with one-click example drugs (*Aspirin, Caffeine, Dopamine, Atenolol*), with batch CSV screening and export capabilities.
 
-Interactive Workflows:
+---
 
-Single-Molecule Analysis: Enter a custom SMILES string for instant inspection.
+## 🧪 Molecular Descriptors Analyzed
 
-Batch Processing: Upload a CSV file containing multiple SMILES strings for high-throughput screening.
+| Descriptor | Symbol | Optimal CNS / BBB Range | Relevance |
+| :--- | :--- | :--- | :--- |
+| **Molecular Weight** | `MolWt` | `< 450 Da` | Smaller molecules diffuse more readily across tight junctions |
+| **Lipophilicity** | `LogP` | `1.0 – 3.0` | Balances membrane solubility with aqueous transport |
+| **Topological Polar Surface Area** | `TPSA` | `< 90 Å²` | Lower polarity reduces desolvation energy penalties |
+| **H-Bond Donors** | `NumHDonors` | `≤ 3` | Excess hydrogen bonding restricts passive diffusion |
+| **H-Bond Acceptors** | `NumHAcceptors` | `≤ 7` | High acceptor counts correlate with poor BBB penetration |
+| **Rotatable Bonds** | `NumRotatableBonds` | `≤ 8` | Lower molecular flexibility improves permeability |
 
-Data Visualization: Inspect feature importance rankings and molecular property distributions.
+---
 
-Export Capability: Download predictive results as a clean CSV report.
+## 🛠️ Tech Stack
 
+| Category | Tools & Libraries |
+| :--- | :--- |
+| **Language** | Python 3 |
+| **Cheminformatics** | RDKit, PubChem PUG REST API |
+| **Machine Learning** | Scikit-Learn (Random Forest), Joblib |
+| **Data & Visualization** | Pandas, NumPy, Matplotlib, Seaborn |
+| **Web Interface** | Streamlit (Custom CSS) |
 
-# 🛠️ Technologies Used
+---
 
-Language: Python 3
+## 📂 Repository Structure
 
-Cheminformatics: RDKit
-
-Machine Learning: Scikit-Learn (Random Forest)
-
-Web Framework: Streamlit
-
-Data Processing: Pandas, NumPy
-
-Visualization: Matplotlib, Seaborn
-
-# Author
-Meghna Jagadeep 
-
-B.Tech Biotechnology
-
-Vellore Institute of Technology (VIT), Vellore
-
+```text
+BBB-Permeability-Classifier/
+├── app.py                        # Interactive Streamlit web application
+├── model_training.py             # RDKit feature extraction & Random Forest training script
+├── requirements.txt              # Project dependencies
+├── BBB_Permeability_Report.pdf   # Technical project report
+└── README.md                     # Project documentation
