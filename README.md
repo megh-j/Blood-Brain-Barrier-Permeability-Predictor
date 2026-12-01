@@ -17,9 +17,6 @@
 
 Predicting whether a pharmacological compound can cross the Blood-Brain Barrier (BBB) is a critical bottleneck in neuro-pharmaceutical drug discovery. This project bridges computational biology and machine learning by extracting physicochemical molecular descriptors from SMILES strings and classifying compounds as **BBB+ (Permeable)** or **BBB− (Non-Permeable)** using a trained Random Forest model—all wrapped in a clean, interactive Streamlit interface.
 
-<!-- Uncomment the line below once you upload a screenshot of your app -->
-<!-- ![BBB Permeability Predictor UI](preview.png) -->
-
 ---
 
 ## ✨ Key Features
@@ -60,22 +57,42 @@ Predicting whether a pharmacological compound can cross the Blood-Brain Barrier 
 
 ```text
 BBB-Permeability-Classifier/
-├── app.py                        # Interactive Streamlit web application
-├── model_training.py             # RDKit feature extraction & Random Forest training script
-├── requirements.txt              # Project dependencies
-├── BBB_Permeability_Report.pdf   # Technical project report
-└── README.md                     # Project documentation
+├── app.py                  # Interactive Streamlit web application
+├── model_training.py       # RDKit feature extraction & Random Forest training script
+├── requirements.txt        # Project dependencies
+├── AI_BBB_Report.pdf       # Technical project report
+└── README.md               # Project documentation
+```
 
-git clone [https://github.com/YOUR-USERNAME/BBB-Permeability-Classifier.git](https://github.com/YOUR-USERNAME/BBB-Permeability-Classifier.git)
-cd BBB-Permeability-Classifier
+---
 
-pip install -r requirements.txt
+## 🚀 Getting Started
 
-python model_training.py
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/YOUR-USERNAME/BBB-Permeability-Classifier.git](https://github.com/YOUR-USERNAME/BBB-Permeability-Classifier.git)
+   cd BBB-Permeability-Classifier
+   ```
 
-python model_training.py
+2. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-Author
-Meghna Jagadeep
+3. **Train the model** *(generates `bbb_rf_model.pkl`)*
+   ```bash
+   python model_training.py
+   ```
 
-B.Tech Biotechnology — Vellore Institute of Technology (VIT), Vellore
+4. **Launch the Streamlit app**
+   ```bash
+   streamlit run app.py
+   ```
+
+---
+
+## 👩‍🔬 Author
+
+**Meghna Jagadeep**  
+B.Tech Biotechnology — Vellore Institute of Technology (VIT), Vellore  
+📫 [Email](mailto:meghnajag24@gmail.com) • [GitHub](https://github.com/megh-j)
