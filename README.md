@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧠 Blood-Brain Barrier (BBB) Permeability Predictor
+#  Blood-Brain Barrier (BBB) Permeability Predictor
 
 **An AI-driven cheminformatics pipeline and interactive web app for predicting Blood-Brain Barrier permeability in early-stage drug discovery.**
 
@@ -13,24 +13,24 @@
 
 ---
 
-## 📌 Overview
+##  Overview
 
 Predicting whether a pharmacological compound can cross the Blood-Brain Barrier (BBB) is a critical bottleneck in neuro-pharmaceutical drug discovery, where roughly 98% of small-molecule drugs fail to reach the CNS in therapeutic concentrations. This project bridges computational biology and machine learning by extracting physicochemical molecular descriptors from SMILES strings and classifying compounds as **BBB+ (Permeable)** or **BBB− (Non-Permeable)** using a trained Random Forest model in an interactive Streamlit interface.
 
 ![BBB Permeability Predictor UI](preview1.png)
 ---
 
-## 📄 Technical Project Report
+##  Technical Project Report
 
 For a complete breakdown of the biological background, QSAR methodology, preprocessing pipeline, evaluation plots, and literature references, read the report included in this repository:
 
-👉 **[Read the Full Technical Report (`AI_BBB_Report.pdf`)](./AI_BBB_Report.pdf)**
+ **[Read the Full Technical Report (`AI_BBB_Report.pdf`)](./AI_BBB_Report.pdf)**
 
 *Includes: Abstract, Dataset Characteristics, Feature Normalization Rationale, Feature Importance Analysis, ROC Curve, Confusion Matrix, Streamlit Prototype Walkthroughs (Aspirin, Caffeine, Atenolol), and References.*
 
 ---
 
-## 📊 Model Performance & Key Findings
+##  Model Performance & Key Findings
 
 Trained on the **MoleculeNet BBBP dataset** (2,039 unique chemical compounds; ~76% BBB+ / 24% BBB−) with RDKit SMILES validation, salt stripping, outlier capping, and `StandardScaler` normalization:
 
@@ -43,7 +43,7 @@ Trained on the **MoleculeNet BBBP dataset** (2,039 unique chemical compounds; ~7
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 * **SMILES Parsing & Compound Lookup:** Converts raw SMILES strings into molecular objects via RDKit and queries the PubChem API to display the compound's common name, IUPAC name, and molecular formula.
 * **Automated Descriptor Extraction:** Computes core physicochemical properties linked to passive BBB diffusion and displays them in color coded cards with optimal CNS reference ranges.
@@ -52,7 +52,7 @@ Trained on the **MoleculeNet BBBP dataset** (2,039 unique chemical compounds; ~7
 
 ---
 
-## 🧪 Molecular Descriptors Analyzed
+##  Molecular Descriptors Analyzed
 
 | Descriptor | Symbol | Optimal CNS / BBB Range | Relevance |
 | :--- | :--- | :--- | :--- |
@@ -77,7 +77,7 @@ Trained on the **MoleculeNet BBBP dataset** (2,039 unique chemical compounds; ~7
 
 ---
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ```text
 BBB-Permeability-Classifier/
@@ -90,7 +90,7 @@ BBB-Permeability-Classifier/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. **Clone the repository**
    ```bash
@@ -120,4 +120,4 @@ BBB-Permeability-Classifier/
 **Meghna Jagadeep**  
 B.Tech Biotechnology
 Vellore Institute of Technology (VIT), Vellore  
-📫 [Email](mailto:meghnajag24@gmail.com) • [GitHub](https://github.com/megh-j)
+ [Email](mailto:meghnajag24@gmail.com) • [GitHub](https://github.com/megh-j)
